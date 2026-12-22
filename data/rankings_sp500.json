@@ -3,225 +3,225 @@
   "most_traded": [
     {
       "symbol": "NVDA",
-      "close": 141.44000244140625,
-      "volume": 234550756,
-      "turnover_eur": 33174859501.27368,
-      "change_pct": 0.1557861625842221,
-      "drawdown_pct": -40.87945193369941,
-      "trend10y_cagr": 48.68947256723626
+      "close": 134.92999267578125,
+      "volume": 203071043,
+      "turnover_eur": 27400374344.65326,
+      "change_pct": -4.602665196023222,
+      "drawdown_pct": -43.6005728232452,
+      "trend10y_cagr": 47.62656934111131
     },
     {
       "symbol": "MU",
-      "close": 800,
-      "volume": 28363057,
-      "turnover_eur": 22690445600,
-      "change_pct": -0.7899593431997387,
-      "drawdown_pct": -27.099755846029826,
-      "trend10y_cagr": 42.48820741832118
+      "close": 773.9149780273438,
+      "volume": 28900572,
+      "turnover_eur": 22366585544.357666,
+      "change_pct": -3.2606277465820317,
+      "drawdown_pct": -29.476761434240217,
+      "trend10y_cagr": 41.97384809564204
+    },
+    {
+      "symbol": "AMD",
+      "close": 475.6400146484375,
+      "volume": 24680402,
+      "turnover_eur": 11738986768.809326,
+      "change_pct": -5.802667178536474,
+      "drawdown_pct": -26.75925792781776,
+      "trend10y_cagr": 44.99632091071453
     },
     {
       "symbol": "AAPL",
-      "close": 342.010009765625,
-      "volume": 37752338,
-      "turnover_eur": 12911677488.055176,
-      "change_pct": 1.258289873614439,
-      "drawdown_pct": -4.610363804692607,
-      "trend10y_cagr": 27.954523377566254
-    },
-    {
-      "symbol": "MSFT",
-      "close": 458.760009765625,
-      "volume": 27406760,
-      "turnover_eur": 12573125485.24414,
-      "change_pct": 1.461907764761339,
-      "drawdown_pct": -17.459514242287177,
-      "trend10y_cagr": 21.856023100800527
+      "close": 341.5400085449219,
+      "volume": 32482204,
+      "turnover_eur": 11093972231.717896,
+      "change_pct": -0.13742323536823112,
+      "drawdown_pct": -4.74145132895819,
+      "trend10y_cagr": 27.91165297989897
     },
     {
       "symbol": "AMZN",
-      "close": 269.6199951171875,
-      "volume": 41374700,
-      "turnover_eur": 11155446411.975098,
-      "change_pct": 1.981991881987311,
-      "drawdown_pct": -0.4614759931085066,
-      "trend10y_cagr": 21.54470901243304
+      "close": 272.8299865722656,
+      "volume": 39931937,
+      "turnover_eur": 10894629835.514557,
+      "change_pct": 1.190561350497368,
+      "drawdown_pct": 0,
+      "trend10y_cagr": 21.780330876655853
     },
     {
       "symbol": "AVGO",
-      "close": 399.7900085449219,
-      "volume": 27677956,
-      "turnover_eur": 11065370265.745972,
-      "change_pct": 2.2350136874522297,
-      "drawdown_pct": 0,
-      "trend10y_cagr": 36.30488487589045
+      "close": 388.94000244140625,
+      "volume": 24454247,
+      "turnover_eur": 9511234887.882751,
+      "change_pct": -2.713926279199766,
+      "drawdown_pct": -2.713926279199763,
+      "trend10y_cagr": 35.82991897840877
     }
   ],
   "most_bought": [
     {
-      "symbol": "GM",
-      "close": 91.43000030517578,
-      "volume": 13805153,
-      "turnover_eur": 1262205143.0029984,
-      "change_pct": 7.438310158113152,
-      "drawdown_pct": -1.0818998125049273,
-      "trend10y_cagr": 9.863699457457887
+      "symbol": "GILD",
+      "close": 161.50999450683594,
+      "volume": 9445339,
+      "turnover_eur": 1525516650.0052032,
+      "change_pct": 3.7581849589475262,
+      "drawdown_pct": -9.411632402928582,
+      "trend10y_cagr": 8.170431616700856
     },
     {
-      "symbol": "VST",
-      "close": 148.89999389648438,
-      "volume": 8872846,
-      "turnover_eur": 1321166715.2444458,
-      "change_pct": 6.463601634979351,
-      "drawdown_pct": -10.68858396937552,
-      "trend10y_cagr": 26.411401189717854
+      "symbol": "HCA",
+      "close": 505.8399963378906,
+      "volume": 1292655,
+      "turnover_eur": 653876600.466156,
+      "change_pct": 2.7232304818075126,
+      "drawdown_pct": -1.1606554487425091,
+      "trend10y_cagr": 21.118090114368115
     },
     {
-      "symbol": "TWLO",
-      "close": 178.3300018310547,
-      "volume": 3574212,
-      "turnover_eur": 637389232.5045776,
-      "change_pct": 5.576933257185434,
-      "drawdown_pct": -40.80724654490496,
-      "trend10y_cagr": 18.85099405215933
+      "symbol": "CMCSA",
+      "close": 26.93000030517578,
+      "volume": 24343571,
+      "turnover_eur": 655572374.4590683,
+      "change_pct": 2.6687029171018133,
+      "drawdown_pct": -1.3914286642168872,
+      "trend10y_cagr": -2.0438155853648055
     },
     {
-      "symbol": "F",
-      "close": 12.5,
-      "volume": 67556981,
-      "turnover_eur": 844462262.5,
-      "change_pct": 5.396293101597436,
-      "drawdown_pct": -14.500683325265374,
-      "trend10y_cagr": 0.08035429138624206
+      "symbol": "COR",
+      "close": 359.4599914550781,
+      "volume": 1565042,
+      "turnover_eur": 562569983.9468384,
+      "change_pct": 2.661785690503973,
+      "drawdown_pct": -1.0733140834731758,
+      "trend10y_cagr": 16.424641641835457
     },
     {
-      "symbol": "RDDT",
-      "close": 113.44000244140625,
-      "volume": 5585321,
-      "turnover_eur": 633598827.8760376,
-      "change_pct": 5.192884174410908,
-      "drawdown_pct": -36.301867160367486,
-      "trend10y_cagr": 8.442398871270097
+      "symbol": "ACN",
+      "close": 223.75,
+      "volume": 4381918,
+      "turnover_eur": 980454152.5,
+      "change_pct": 2.304418239411656,
+      "drawdown_pct": -15.616987136143546,
+      "trend10y_cagr": 6.654678123088353
     },
     {
-      "symbol": "CPRT",
-      "close": 33.43000030517578,
-      "volume": 18009834,
-      "turnover_eur": 602068756.1161652,
-      "change_pct": 3.466415612134916,
-      "drawdown_pct": -2.621618053817787,
-      "trend10y_cagr": 17.056405856016397
+      "symbol": "HPQ",
+      "close": 31.780000686645508,
+      "volume": 17889723,
+      "turnover_eur": 568535409.2238979,
+      "change_pct": 2.2193648461599715,
+      "drawdown_pct": -10.428407281083086,
+      "trend10y_cagr": 7.725295581570357
     }
   ],
   "most_sold": [
     {
-      "symbol": "TGT",
-      "close": 159.19000244140625,
-      "volume": 4519416,
-      "turnover_eur": 719445844.0737305,
-      "change_pct": -4.579511662048238,
-      "drawdown_pct": -10.917736340245554,
-      "trend10y_cagr": 7.999381134837469
-    },
-    {
-      "symbol": "KLAC",
-      "close": 147.0399932861328,
-      "volume": 9154603,
-      "turnover_eur": 1346092763.6572113,
-      "change_pct": -3.7822364618941666,
-      "drawdown_pct": -28.92841910197722,
-      "trend10y_cagr": 33.93634883861121
-    },
-    {
-      "symbol": "AMAT",
-      "close": 317.75,
-      "volume": 6891144,
-      "turnover_eur": 2189661006,
-      "change_pct": -3.2017332154254987,
-      "drawdown_pct": -41.40481248922306,
-      "trend10y_cagr": 25.413418429391154
-    },
-    {
-      "symbol": "LRCX",
-      "close": 191.1300048828125,
-      "volume": 11676214,
-      "turnover_eur": 2231674838.8327637,
-      "change_pct": -3.068256424431769,
-      "drawdown_pct": -44.99697537937736,
-      "trend10y_cagr": 33.32615332026001
-    },
-    {
-      "symbol": "ADSK",
-      "close": 215.97000122070312,
-      "volume": 2855542,
-      "turnover_eur": 616711409.225769,
-      "change_pct": -3.0481206022495413,
-      "drawdown_pct": -20.182566361750276,
-      "trend10y_cagr": 11.218518089968764
+      "symbol": "CDNS",
+      "close": 277.7099914550781,
+      "volume": 3906002,
+      "turnover_eur": 1084735782.043518,
+      "change_pct": -13.86433786151299,
+      "drawdown_pct": -22.761785319546345,
+      "trend10y_cagr": 26.842433144779278
     },
     {
       "symbol": "COHR",
-      "close": 284.5400085449219,
-      "volume": 5277106,
-      "turnover_eur": 1501547786.3324585,
-      "change_pct": -2.9999276957896583,
-      "drawdown_pct": -18.985249258022808,
-      "trend10y_cagr": 25.375265240315837
+      "close": 248.6300048828125,
+      "volume": 12363872,
+      "turnover_eur": 3074029555.7304688,
+      "change_pct": -12.62037062757734,
+      "drawdown_pct": -29.209611064668294,
+      "trend10y_cagr": 23.653569275957697
+    },
+    {
+      "symbol": "SNPS",
+      "close": 422.1000061035156,
+      "volume": 3008811,
+      "turnover_eur": 1270019141.464325,
+      "change_pct": -10.679899366968689,
+      "drawdown_pct": -17.23366846680029,
+      "trend10y_cagr": 21.590733448998666
+    },
+    {
+      "symbol": "TER",
+      "close": 223.9199981689453,
+      "volume": 3656375,
+      "turnover_eur": 818735483.3049774,
+      "change_pct": -8.345953744589691,
+      "drawdown_pct": -50.133619742583726,
+      "trend10y_cagr": 24.160139802864066
+    },
+    {
+      "symbol": "LITE",
+      "close": 632.8699951171875,
+      "volume": 3962201,
+      "turnover_eur": 2507558127.5233154,
+      "change_pct": -8.11725540834306,
+      "drawdown_pct": -44.16181564453694,
+      "trend10y_cagr": 31.639416403080546
+    },
+    {
+      "symbol": "MRVL",
+      "close": 161.52999877929688,
+      "volume": 25280739,
+      "turnover_eur": 4083597739.809723,
+      "change_pct": -7.64436568539883,
+      "drawdown_pct": -43.719733360099966,
+      "trend10y_cagr": 27.418068698798102
     }
   ],
   "turnarounds": [
     {
       "symbol": "SNDK",
-      "close": 91.8499984741211,
-      "volume": 95616258,
-      "turnover_eur": 8782353151.401169,
-      "change_pct": -0.5091001107634047,
-      "drawdown_pct": -61.06071028794786,
-      "trend10y_cagr": 35.203104525954075
+      "close": 86.33999633789062,
+      "volume": 83119602,
+      "turnover_eur": 7176546132.286926,
+      "change_pct": -5.998913693812333,
+      "drawdown_pct": -63.39664467075741,
+      "trend10y_cagr": 34.36926798035289
     },
     {
       "symbol": "INTC",
-      "close": 59.20000076293945,
-      "volume": 75757644,
-      "turnover_eur": 4484852582.5984955,
-      "change_pct": 0.6802747127023646,
-      "drawdown_pct": -53.528533600299255,
-      "trend10y_cagr": 4.832088998472162
+      "close": 56.869998931884766,
+      "volume": 86968741,
+      "turnover_eur": 4945912207.777363,
+      "change_pct": -3.935813853085829,
+      "drawdown_pct": -55.3575640125908,
+      "trend10y_cagr": 4.400691568407766
     },
     {
       "symbol": "NOW",
-      "close": 78.58999633789062,
-      "volume": 20283450,
-      "turnover_eur": 1594076261.2197876,
-      "change_pct": -1.1322198390561473,
-      "drawdown_pct": -50.55989367227758,
-      "trend10y_cagr": 18.08343087719544
-    },
-    {
-      "symbol": "FICO",
-      "close": 614.0399780273438,
-      "volume": 692531,
-      "turnover_eur": 425241720.0232544,
-      "change_pct": -3.0197731897406257,
-      "drawdown_pct": -47.637446594825825,
-      "trend10y_cagr": 17.66154543499323
+      "close": 78.9000015258789,
+      "volume": 15845069,
+      "turnover_eur": 1250175968.2776566,
+      "change_pct": 0.39445884009898896,
+      "drawdown_pct": -50.36487280231354,
+      "trend10y_cagr": 17.89948653954618
     },
     {
       "symbol": "TER",
-      "close": 244.30999755859375,
-      "volume": 2937045,
-      "turnover_eur": 717549456.77948,
-      "change_pct": -0.47661650208105194,
-      "drawdown_pct": -45.59282181775725,
-      "trend10y_cagr": 25.310393883608874
+      "close": 223.9199981689453,
+      "volume": 3656375,
+      "turnover_eur": 818735483.3049774,
+      "change_pct": -8.345953744589691,
+      "drawdown_pct": -50.133619742583726,
+      "trend10y_cagr": 24.160139802864066
     },
     {
       "symbol": "LRCX",
-      "close": 191.1300048828125,
-      "volume": 11676214,
-      "turnover_eur": 2231674838.8327637,
-      "change_pct": -3.068256424431769,
-      "drawdown_pct": -44.99697537937736,
-      "trend10y_cagr": 33.32615332026001
+      "close": 180.0800018310547,
+      "volume": 11712988,
+      "turnover_eur": 2109274900.4871216,
+      "change_pct": -5.781406775211929,
+      "drawdown_pct": -48.17692397136552,
+      "trend10y_cagr": 32.489070519907415
+    },
+    {
+      "symbol": "FICO",
+      "close": 626.7899780273438,
+      "volume": 382783,
+      "turnover_eur": 239924548.15924072,
+      "change_pct": 2.0764120344347075,
+      "drawdown_pct": -46.55018423438349,
+      "trend10y_cagr": 17.881169509427195
     }
   ]
 }
