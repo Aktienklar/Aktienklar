@@ -1,251 +1,251 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "most_traded": [
     {
       "symbol": "SAP.DE",
       "name": "SAP",
-      "close": 190.16000366210938,
-      "volume": 1580896,
-      "turnover_eur": 300623189.14941406,
+      "close": 187.47999572753906,
+      "volume": 1561156,
+      "turnover_eur": 292685520.210022,
       "change_pct": 0,
-      "drawdown_pct": -11.860948476426714,
-      "trend10y_cagr": 8.735644400504583
-    },
-    {
-      "symbol": "ENR.DE",
-      "name": "Siemens Energy",
-      "close": 133.9600067138672,
-      "volume": 1838241,
-      "turnover_eur": 246250776.70170593,
-      "change_pct": 0,
-      "drawdown_pct": -13.20460678216313,
-      "trend10y_cagr": 19.799566896870502
+      "drawdown_pct": -13.103130601372392,
+      "trend10y_cagr": 8.619753074247871
     },
     {
       "symbol": "ALV.DE",
       "name": "Allianz",
-      "close": 467.29998779296875,
-      "volume": 453708,
-      "turnover_eur": 212017742.86157227,
+      "close": 475.1000061035156,
+      "volume": 523243,
+      "turnover_eur": 248592752.49362183,
       "change_pct": 0,
-      "drawdown_pct": -2.0746069071279516,
-      "trend10y_cagr": 11.503038918139374
+      "drawdown_pct": -0.440068325606946,
+      "trend10y_cagr": 11.712654721938254
     },
     {
       "symbol": "SIE.DE",
       "name": "Siemens",
-      "close": 257.95001220703125,
-      "volume": 793633,
-      "turnover_eur": 204717642.03790283,
+      "close": 259.70001220703125,
+      "volume": 899137,
+      "turnover_eur": 233505889.87579346,
       "change_pct": 0,
-      "drawdown_pct": -11.005690262118462,
-      "trend10y_cagr": 9.544138516200196
+      "drawdown_pct": -10.40192970902224,
+      "trend10y_cagr": 9.594427811746776
+    },
+    {
+      "symbol": "ENR.DE",
+      "name": "Siemens Energy",
+      "close": 132.6999969482422,
+      "volume": 1538966,
+      "turnover_eur": 204220783.5034485,
+      "change_pct": 0,
+      "drawdown_pct": -13.471572496012929,
+      "trend10y_cagr": 19.686405236773787
+    },
+    {
+      "symbol": "RHM.DE",
+      "name": "Rheinmetall",
+      "close": 796,
+      "volume": 193826,
+      "turnover_eur": 154285496,
+      "change_pct": 0,
+      "drawdown_pct": -32.15137801489857,
+      "trend10y_cagr": 28.68491244253615
     },
     {
       "symbol": "IFX.DE",
       "name": "Infineon",
-      "close": 49.79499816894531,
-      "volume": 3818409,
-      "turnover_eur": 190137669.1632843,
+      "close": 48.67499923706055,
+      "volume": 3164333,
+      "turnover_eur": 154023906.3608055,
       "change_pct": 0,
-      "drawdown_pct": -23.01329942176786,
-      "trend10y_cagr": 11.671889406726166
-    },
-    {
-      "symbol": "DTE.DE",
-      "name": "Deutsche Telekom",
-      "close": 28.469999313354492,
-      "volume": 5550015,
-      "turnover_eur": 158008923.23910713,
-      "change_pct": 0,
-      "drawdown_pct": -2.4331767799719795,
-      "trend10y_cagr": 5.888957166717135
+      "drawdown_pct": -24.744899493815385,
+      "trend10y_cagr": 11.39790988362841
     }
   ],
   "most_bought": [
     {
       "symbol": "SAP.DE",
       "name": "SAP",
-      "close": 190.16000366210938,
-      "volume": 1580896,
-      "turnover_eur": 300623189.14941406,
+      "close": 187.47999572753906,
+      "volume": 1561156,
+      "turnover_eur": 292685520.210022,
       "change_pct": 0,
-      "drawdown_pct": -11.860948476426714,
-      "trend10y_cagr": 8.735644400504583
-    },
-    {
-      "symbol": "ENR.DE",
-      "name": "Siemens Energy",
-      "close": 133.9600067138672,
-      "volume": 1838241,
-      "turnover_eur": 246250776.70170593,
-      "change_pct": 0,
-      "drawdown_pct": -13.20460678216313,
-      "trend10y_cagr": 19.799566896870502
+      "drawdown_pct": -13.103130601372392,
+      "trend10y_cagr": 8.619753074247871
     },
     {
       "symbol": "ALV.DE",
       "name": "Allianz",
-      "close": 467.29998779296875,
-      "volume": 453708,
-      "turnover_eur": 212017742.86157227,
+      "close": 475.1000061035156,
+      "volume": 523243,
+      "turnover_eur": 248592752.49362183,
       "change_pct": 0,
-      "drawdown_pct": -2.0746069071279516,
-      "trend10y_cagr": 11.503038918139374
+      "drawdown_pct": -0.440068325606946,
+      "trend10y_cagr": 11.712654721938254
     },
     {
       "symbol": "SIE.DE",
       "name": "Siemens",
-      "close": 257.95001220703125,
-      "volume": 793633,
-      "turnover_eur": 204717642.03790283,
+      "close": 259.70001220703125,
+      "volume": 899137,
+      "turnover_eur": 233505889.87579346,
       "change_pct": 0,
-      "drawdown_pct": -11.005690262118462,
-      "trend10y_cagr": 9.544138516200196
+      "drawdown_pct": -10.40192970902224,
+      "trend10y_cagr": 9.594427811746776
+    },
+    {
+      "symbol": "ENR.DE",
+      "name": "Siemens Energy",
+      "close": 132.6999969482422,
+      "volume": 1538966,
+      "turnover_eur": 204220783.5034485,
+      "change_pct": 0,
+      "drawdown_pct": -13.471572496012929,
+      "trend10y_cagr": 19.686405236773787
+    },
+    {
+      "symbol": "RHM.DE",
+      "name": "Rheinmetall",
+      "close": 796,
+      "volume": 193826,
+      "turnover_eur": 154285496,
+      "change_pct": 0,
+      "drawdown_pct": -32.15137801489857,
+      "trend10y_cagr": 28.68491244253615
     },
     {
       "symbol": "IFX.DE",
       "name": "Infineon",
-      "close": 49.79499816894531,
-      "volume": 3818409,
-      "turnover_eur": 190137669.1632843,
+      "close": 48.67499923706055,
+      "volume": 3164333,
+      "turnover_eur": 154023906.3608055,
       "change_pct": 0,
-      "drawdown_pct": -23.01329942176786,
-      "trend10y_cagr": 11.671889406726166
-    },
-    {
-      "symbol": "DTE.DE",
-      "name": "Deutsche Telekom",
-      "close": 28.469999313354492,
-      "volume": 5550015,
-      "turnover_eur": 158008923.23910713,
-      "change_pct": 0,
-      "drawdown_pct": -2.4331767799719795,
-      "trend10y_cagr": 5.888957166717135
+      "drawdown_pct": -24.744899493815385,
+      "trend10y_cagr": 11.39790988362841
     }
   ],
   "most_sold": [
     {
       "symbol": "SAP.DE",
       "name": "SAP",
-      "close": 190.16000366210938,
-      "volume": 1580896,
-      "turnover_eur": 300623189.14941406,
+      "close": 187.47999572753906,
+      "volume": 1561156,
+      "turnover_eur": 292685520.210022,
       "change_pct": 0,
-      "drawdown_pct": -11.860948476426714,
-      "trend10y_cagr": 8.735644400504583
-    },
-    {
-      "symbol": "ENR.DE",
-      "name": "Siemens Energy",
-      "close": 133.9600067138672,
-      "volume": 1838241,
-      "turnover_eur": 246250776.70170593,
-      "change_pct": 0,
-      "drawdown_pct": -13.20460678216313,
-      "trend10y_cagr": 19.799566896870502
+      "drawdown_pct": -13.103130601372392,
+      "trend10y_cagr": 8.619753074247871
     },
     {
       "symbol": "ALV.DE",
       "name": "Allianz",
-      "close": 467.29998779296875,
-      "volume": 453708,
-      "turnover_eur": 212017742.86157227,
+      "close": 475.1000061035156,
+      "volume": 523243,
+      "turnover_eur": 248592752.49362183,
       "change_pct": 0,
-      "drawdown_pct": -2.0746069071279516,
-      "trend10y_cagr": 11.503038918139374
+      "drawdown_pct": -0.440068325606946,
+      "trend10y_cagr": 11.712654721938254
     },
     {
       "symbol": "SIE.DE",
       "name": "Siemens",
-      "close": 257.95001220703125,
-      "volume": 793633,
-      "turnover_eur": 204717642.03790283,
+      "close": 259.70001220703125,
+      "volume": 899137,
+      "turnover_eur": 233505889.87579346,
       "change_pct": 0,
-      "drawdown_pct": -11.005690262118462,
-      "trend10y_cagr": 9.544138516200196
+      "drawdown_pct": -10.40192970902224,
+      "trend10y_cagr": 9.594427811746776
+    },
+    {
+      "symbol": "ENR.DE",
+      "name": "Siemens Energy",
+      "close": 132.6999969482422,
+      "volume": 1538966,
+      "turnover_eur": 204220783.5034485,
+      "change_pct": 0,
+      "drawdown_pct": -13.471572496012929,
+      "trend10y_cagr": 19.686405236773787
+    },
+    {
+      "symbol": "RHM.DE",
+      "name": "Rheinmetall",
+      "close": 796,
+      "volume": 193826,
+      "turnover_eur": 154285496,
+      "change_pct": 0,
+      "drawdown_pct": -32.15137801489857,
+      "trend10y_cagr": 28.68491244253615
     },
     {
       "symbol": "IFX.DE",
       "name": "Infineon",
-      "close": 49.79499816894531,
-      "volume": 3818409,
-      "turnover_eur": 190137669.1632843,
+      "close": 48.67499923706055,
+      "volume": 3164333,
+      "turnover_eur": 154023906.3608055,
       "change_pct": 0,
-      "drawdown_pct": -23.01329942176786,
-      "trend10y_cagr": 11.671889406726166
-    },
-    {
-      "symbol": "DTE.DE",
-      "name": "Deutsche Telekom",
-      "close": 28.469999313354492,
-      "volume": 5550015,
-      "turnover_eur": 158008923.23910713,
-      "change_pct": 0,
-      "drawdown_pct": -2.4331767799719795,
-      "trend10y_cagr": 5.888957166717135
+      "drawdown_pct": -24.744899493815385,
+      "trend10y_cagr": 11.39790988362841
     }
   ],
   "turnarounds": [
     {
       "symbol": "RHM.DE",
       "name": "Rheinmetall",
-      "close": 791.5,
-      "volume": 152783,
-      "turnover_eur": 120927744.5,
+      "close": 796,
+      "volume": 193826,
+      "turnover_eur": 154285496,
       "change_pct": 0,
-      "drawdown_pct": -32.85544899774562,
-      "trend10y_cagr": 28.636147373346365
+      "drawdown_pct": -32.15137801489857,
+      "trend10y_cagr": 28.68491244253615
     },
     {
       "symbol": "IFX.DE",
       "name": "Infineon",
-      "close": 49.79499816894531,
-      "volume": 3818409,
-      "turnover_eur": 190137669.1632843,
+      "close": 48.67499923706055,
+      "volume": 3164333,
+      "turnover_eur": 154023906.3608055,
       "change_pct": 0,
-      "drawdown_pct": -23.01329942176786,
-      "trend10y_cagr": 11.671889406726166
+      "drawdown_pct": -24.744899493815385,
+      "trend10y_cagr": 11.39790988362841
     },
     {
       "symbol": "DBK.DE",
       "name": "Deutsche Bank",
-      "close": 29.760000228881836,
-      "volume": 3384300,
-      "turnover_eur": 100716768.7746048,
+      "close": 30.094999313354492,
+      "volume": 3337469,
+      "turnover_eur": 100441127.2633419,
       "change_pct": 0,
-      "drawdown_pct": -16.755244115015845,
-      "trend10y_cagr": 6.508012762051307
-    },
-    {
-      "symbol": "MTX.DE",
-      "name": "MTU Aero Engines",
-      "close": 323.1000061035156,
-      "volume": 226463,
-      "turnover_eur": 73170196.68222046,
-      "change_pct": 0,
-      "drawdown_pct": -13.747997640386767,
-      "trend10y_cagr": 11.351439767493066
+      "drawdown_pct": -15.818183738868552,
+      "trend10y_cagr": 6.591326131102471
     },
     {
       "symbol": "ENR.DE",
       "name": "Siemens Energy",
-      "close": 133.9600067138672,
-      "volume": 1838241,
-      "turnover_eur": 246250776.70170593,
+      "close": 132.6999969482422,
+      "volume": 1538966,
+      "turnover_eur": 204220783.5034485,
       "change_pct": 0,
-      "drawdown_pct": -13.20460678216313,
-      "trend10y_cagr": 19.799566896870502
+      "drawdown_pct": -13.471572496012929,
+      "trend10y_cagr": 19.686405236773787
     },
     {
-      "symbol": "HEI.DE",
-      "name": "Heidelberg Materials",
-      "close": 165.64999389648438,
-      "volume": 301644,
-      "turnover_eur": 49967326.75891113,
+      "symbol": "SAP.DE",
+      "name": "SAP",
+      "close": 187.47999572753906,
+      "volume": 1561156,
+      "turnover_eur": 292685520.210022,
       "change_pct": 0,
-      "drawdown_pct": -12.608814967281956,
-      "trend10y_cagr": 6.684716162914106
+      "drawdown_pct": -13.103130601372392,
+      "trend10y_cagr": 8.619753074247871
+    },
+    {
+      "symbol": "MTX.DE",
+      "name": "MTU Aero Engines",
+      "close": 327.20001220703125,
+      "volume": 172730,
+      "turnover_eur": 56517258.10852051,
+      "change_pct": 0,
+      "drawdown_pct": -12.653495228023582,
+      "trend10y_cagr": 11.466689579031165
     }
   ]
 }
